@@ -1,9 +1,9 @@
 cask "railbench" do
   arch arm: "arm64", intel: "x64"
 
-  version "26.12.2"
-  sha256 arm:   "b54148ddbf96987a6c4981186b26c7d3d16e924f0c3b693980551e33efb2ad5f",
-         intel: "2ca3f9b63fb316e61da0ec00e6b925ad2b8bb1f84261e8404b989608b9f2fecc"
+  version "26.12.24"
+  sha256 arm:   "efabbfeab6288e2a414173ea6d9f01a5946dea081950c03cf43dc6fbf7baab0c",
+         intel: "d4fe0f9608fc86150428c43f3c1bfe47f8d70077589b183a9d060d85da588abe"
 
   url "https://github.com/Nicolaikurz/railbench/releases/download/v#{version}/railbench-#{version}-mac-#{arch}.zip"
   name "RAILbench"
